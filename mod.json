@@ -1,0 +1,58 @@
+{
+  "mod_id": "com.autodeco.aimod",
+  "name": "Auto Deco AI & Templates Mod",
+  "version": "1.2.0",
+  "author": "AI Modding Team",
+  "description": "Decoracion automatica de vehiculos mediante plantillas predisenadas y generacion de livery por IA mediante prompts de texto.",
+  "dependencies": {
+    "core_game_api": ">=2.4.0",
+    "ai_vision_bridge": ">=1.0.2"
+  },
+  "ai_config": {
+    "endpoint_url": "https://api.autodeco-ai.local/v1/generate",
+    "model": "stable-diffusion-v2-car-tuning-v4",
+    "fallback_style": "tpl_street_custom",
+    "allow_procedural_stickers": true
+  },
+  "templates": [
+    {
+      "id": "tpl_pro_racing",
+      "name": "Pro Racing Red Bull Inspired",
+      "category": "Racing",
+      "tags": ["deportivo", "circuito", "patrocinadores", "veloz", "red", "blue", "gold"],
+      "elements": {
+        "body_paint": { "color": "#0F1A36", "finish": "glossy", "metallic": 0.85, "roughness": 0.15 },
+        "livery": { "texture_map": "textures/livery_racing_01.png", "opacity": 1.0 },
+        "spoiler": { "model": "wing_carbon_gt", "material": "carbon_fiber", "scale": [1.0, 1.0, 1.0] },
+        "wheels": { "rim_model": "bbs_sport_18", "color": "#E5A93B", "metallic": 0.9 },
+        "underglow": { "enabled": false, "color": "#000000" }
+      }
+    },
+    {
+      "id": "tpl_cyberpunk_neon",
+      "name": "Cyberpunk Neon Grid",
+      "category": "Cyberpunk",
+      "tags": ["futurista", "neon", "cyber", "nocturno", "led", "magenta", "cian", "oscuro"],
+      "elements": {
+        "body_paint": { "color": "#080214", "finish": "matte", "metallic": 0.4, "roughness": 0.6 },
+        "livery": { "texture_map": "textures/cyber_glitch_patterns.png", "opacity": 0.9 },
+        "spoiler": { "model": "cyber_wing_led", "material": "matte_black_neon", "scale": [1.05, 1.0, 1.0] },
+        "wheels": { "rim_model": "turbofan_cyber_20", "color": "#00FFCC", "metallic": 0.8 },
+        "underglow": { "enabled": true, "color": "#FF007F", "intensity": 2.5 }
+      }
+    },
+    {
+      "id": "tpl_vintage_retro",
+      "name": "Vintage Classic Rally",
+      "category": "Classic",
+      "tags": ["retro", "vintage", "rally", "crema", "stripes", "nostalgia", "70s"],
+      "elements": {
+        "body_paint": { "color": "#F3E8D2", "finish": "classic_lacquer", "metallic": 0.1, "roughness": 0.3 },
+        "livery": { "texture_map": "textures/rally_stripes_retro.png", "opacity": 0.95 },
+        "spoiler": { "model": "ducktail_classic", "material": "body_color", "scale": [1.0, 1.0, 1.0] },
+        "wheels": { "rim_model": "wire_spoke_classic", "color": "#C0C0C0", "metallic": 0.85 },
+        "underglow": { "enabled": false, "color": "#000000" }
+      }
+    }
+  ]
+}
